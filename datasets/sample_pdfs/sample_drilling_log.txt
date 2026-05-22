@@ -1,0 +1,6 @@
+Sample Drilling Operations Note
+Well: Demo-01
+Observation: Standpipe pressure increased from 2200 psi to 2850 psi while rate of penetration dropped.
+Possible causes: bit balling, poor hole cleaning, mud weight inconsistency, or formation change.
+Recommended validation: compare flow rate, torque, WOB, mud properties, and cuttings returns before action.
+Safety note: escalate to drilling supervisor before changing parameters.
