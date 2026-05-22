@@ -1,3 +1,4 @@
+
 # Oilfield Two-Way Validation Agent Copilot
 
 A hackathon-ready MVP for oil & gas / geoscience research. It supports document upload, retrieval, and a two-way agent loop that validates its interpretation before answering.
@@ -112,3 +113,4 @@ Content-Type: application/json
 
 {"session_id":"demo","validation_token":"...","approved":true}
 ```
+
